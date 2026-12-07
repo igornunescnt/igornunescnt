@@ -1,80 +1,90 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:172554,100:2563EB&height=190&section=header&text=Ygor%20Nunes&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Desenvolvimento%20%7C%20Tecnologia%20%7C%20Aprendizado%20cont%C3%ADnuo&descAlignY=60&descSize=16" width="100%" alt="Banner Ygor Nunes" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1E293B&height=150&section=header&text=Ygor%20Nunes&fontSize=42&fontColor=F8FAFC&fontAlignY=45&desc=Backend%20%7C%20Java%20%7C%20Desenvolvimento%20de%20Software&descAlignY=70&descSize=15" width="100%" alt="Ygor Nunes — Backend Java" />
 
-### Olá! Seja bem-vindo ao meu GitHub 👋
+### Olá! Bem-vindo ao meu GitHub 👋
 
-**Desenvolvedor com foco em Backend e no ecossistema Java.**
+**Desenvolvedor com foco em Backend Java**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nunesygor96/)
-[![Portfólio](https://img.shields.io/badge/Portfólio-Visitar-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://ygornunes-porfolio.vercel.app)
-[![Email](https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:igornunescnt@gmail.com)
-
-</div>
-
----
-
-## 👨‍💻 Sobre mim
-
-Sou formado em **Análise e Desenvolvimento de Sistemas** e gosto de transformar ideias e necessidades reais em soluções de software.
-
-Minha experiência passa pelo desenvolvimento e manutenção de sistemas ERP, APIs e aplicações web. Tenho maior interesse no **backend**, especialmente com Java, mas também exploro o desenvolvimento Full Stack para entender e construir aplicações de ponta a ponta.
-
-Por aqui você vai encontrar projetos, experimentos e estudos que fazem parte da minha evolução como desenvolvedor.
-
-## 🧰 Tecnologias
-
-<div align="center">
-
-### Backend
-<img src="https://skillicons.dev/icons?i=java,spring,nodejs,express" alt="Java, Spring, Node.js e Express" />
-
-### Frontend
-<img src="https://skillicons.dev/icons?i=js,react,vite,html,css,tailwind" alt="JavaScript, React, Vite, HTML, CSS e Tailwind" />
-
-### Banco de dados e ferramentas
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,git,github,docker" alt="PostgreSQL, MongoDB, MySQL, Git, GitHub e Docker" />
-
-</div>
-
-## 🚀 Projetos em destaque
-
-<div align="center">
-
-<a href="https://github.com/igornunescnt/erp-api">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=igornunescnt&repo=erp-api&theme=tokyonight&hide_border=true" alt="ERP API" />
-</a>
-<a href="https://github.com/igornunescnt/EnergySolutions">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=igornunescnt&repo=EnergySolutions&theme=tokyonight&hide_border=true" alt="EnergySolutions" />
-</a>
-<a href="https://github.com/igornunescnt/ProjectFlow-app">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=igornunescnt&repo=ProjectFlow-app&theme=tokyonight&hide_border=true" alt="ProjectFlow" />
-</a>
-
-</div>
-
-| Projeto | Um pouco sobre |
-|---|---|
-| [ERP API](https://github.com/igornunescnt/erp-api) | API com Java, Spring Boot, PostgreSQL e arquitetura em camadas. |
-| [EnergySolutions](https://github.com/igornunescnt/EnergySolutions) | Aplicação web com API REST, autenticação JWT e gerenciamento de contatos. |
-| [ProjectFlow](https://github.com/igornunescnt/ProjectFlow-app) | Gerenciador de tarefas em Kanban desenvolvido com React, Vite e Zustand. |
-
-## 📊 GitHub
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=igornunescnt&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=igornunescnt&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas" />
+<a href="https://www.linkedin.com/in/nunesygor96/"><img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://ygornunes-porfolio.vercel.app"><img src="https://img.shields.io/badge/Portfólio-Acessar-334155?style=flat-square&logo=vercel&logoColor=white" alt="Portfólio" /></a>
+<a href="mailto:igornunescnt@gmail.com"><img src="https://img.shields.io/badge/Email-Contato-B45309?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
 ---
 
+## Sobre
+
+Sou formado em **Análise e Desenvolvimento de Sistemas** e direciono meus estudos e projetos ao desenvolvimento de software, com foco em **backend e no ecossistema Java**.
+
+Tenho experiência profissional com desenvolvimento e manutenção de sistemas ERP, incluindo endpoints, operações CRUD, persistência de dados com JPA e consultas SQL. Também desenvolvo projetos pessoais para praticar arquitetura, integração entre aplicações e construção de APIs.
+
+Atualmente, busco uma oportunidade como **Desenvolvedor Backend Java Júnior**.
+
+## Tecnologias
+
+**Backend**
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,express" alt="Java, Spring, Node.js e Express" />
+</p>
+
+**Frontend**
+<p>
+  <img src="https://skillicons.dev/icons?i=js,react,vite,html,css,tailwind" alt="JavaScript, React, Vite, HTML, CSS e Tailwind" />
+</p>
+
+**Banco de dados e ferramentas**
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,git,github,docker" alt="PostgreSQL, MySQL, MongoDB, Git, GitHub e Docker" />
+</p>
+
+## Projetos em destaque
+
+<p align="center">
+  <a href="https://github.com/igornunescnt/erp-api">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=igornunescnt&repo=erp-api&theme=github_dark&hide_border=true&description_lines_count=2" alt="ERP API — Java, Spring Boot e PostgreSQL" />
+  </a>
+</p>
+
+**ERP API**  
+API desenvolvida com Java e Spring Boot, utilizando PostgreSQL e arquitetura em camadas (Controller, Service e Repository).  
+[Ver repositório](https://github.com/igornunescnt/erp-api)
+
+<p align="center">
+  <a href="https://github.com/igornunescnt/EnergySolutions">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=igornunescnt&repo=EnergySolutions&theme=github_dark&hide_border=true&description_lines_count=2" alt="EnergySolutions — Node.js, Express e JWT" />
+  </a>
+</p>
+
+**EnergySolutions**  
+Aplicação com API REST desenvolvida em Node.js e Express, com autenticação JWT e gerenciamento de contatos.  
+[Ver repositório](https://github.com/igornunescnt/EnergySolutions)
+
+<p align="center">
+  <a href="https://github.com/igornunescnt/ProjectFlow-app">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=igornunescnt&repo=ProjectFlow-app&theme=github_dark&hide_border=true&description_lines_count=2" alt="ProjectFlow — React, Vite e Zustand" />
+  </a>
+</p>
+
+**ProjectFlow**  
+Gerenciador de tarefas no estilo Kanban, com criação, movimentação, conclusão e exclusão de tarefas. Desenvolvido com React, Vite e Zustand.  
+[Ver repositório](https://github.com/igornunescnt/ProjectFlow-app)
+
+## GitHub em números
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=igornunescnt&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=igornunescnt&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Linguagens mais utilizadas" />
+</div>
+
+---
+
 <div align="center">
 
-**Obrigado pela visita!**  
-Sempre aprendendo, construindo e evoluindo. 🚀
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:172554,100:111827&height=100&section=footer" width="100%" alt="" />
+*Obrigado pela visita. Sempre aprendendo, construindo e evoluindo.* 🚀
 
 </div>
