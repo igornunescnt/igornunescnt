@@ -6,7 +6,7 @@
 
 **Desenvolvedor com foco em Backend Java**
 
-[LinkedIn](https://www.linkedin.com/in/nunesygor96/) · [Portfólio](https://ygornunes-porfolio.vercel.app) · [E-mail](mailto:igornunescnt@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/nunesygor96/) · [Portfólio](https://igornunescnt.github.io/portfolio-pessoal/) · [E-mail](mailto:igornunescnt@gmail.com)
 
 </div>
 
