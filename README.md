@@ -1,69 +1,80 @@
-# Ygor Vinícius Pereira Nunes
+<div align="center">
 
-**Desenvolvedor Java Júnior | Backend | APIs REST**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:172554,100:2563EB&height=190&section=header&text=Ygor%20Nunes&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Desenvolvimento%20%7C%20Tecnologia%20%7C%20Aprendizado%20cont%C3%ADnuo&descAlignY=60&descSize=16" width="100%" alt="Banner Ygor Nunes" />
 
-Goiânia – GO · Disponível para oportunidades em todo o Brasil
+### Olá! Seja bem-vindo ao meu GitHub 👋
 
-Sou tecnólogo em Análise e Desenvolvimento de Sistemas e atuo com desenvolvimento de software, com foco em backend e construção de APIs.
+**Desenvolvedor com foco em Backend e no ecossistema Java.**
 
-Tenho experiência profissional com manutenção e evolução de um ERP desenvolvido em Java, trabalhando com código legado, criação de endpoints, operações CRUD, consultas SQL, integração com banco de dados e correção de bugs. Nesse contexto, utilizei JPA, JavaBeans e o padrão Facade, implementando funcionalidades de acordo com as demandas do negócio.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nunesygor96/)
+[![Portfólio](https://img.shields.io/badge/Portfólio-Visitar-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://ygornunes-porfolio.vercel.app)
+[![Email](https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:igornunescnt@gmail.com)
 
-Também desenvolvo projetos pessoais para praticar e aprofundar conhecimentos em Java, Spring Boot, PostgreSQL, Node.js, Express e React. Busco uma oportunidade como Desenvolvedor Java Júnior ou Desenvolvedor Backend para contribuir com soluções de software e continuar evoluindo tecnicamente.
+</div>
 
-## Tecnologias e conhecimentos
+---
 
-**Backend:** Java, Spring Boot, Node.js, Express, APIs REST, endpoints, CRUD, JWT  
-**Persistência e bancos de dados:** JPA, SQL, PostgreSQL, MongoDB  
-**Frontend:** JavaScript, React, HTML, CSS  
-**Conceitos e ferramentas:** Padrão Facade, JavaBeans, arquitetura em camadas, Git e GitHub
+## 👨‍💻 Sobre mim
 
-## Experiência profissional
+Sou formado em **Análise e Desenvolvimento de Sistemas** e gosto de transformar ideias e necessidades reais em soluções de software.
 
-**Desenvolvedor Java (Trainee) — Interset Tecnologia**  
-*Setembro de 2025 – Outubro de 2025*
+Minha experiência passa pelo desenvolvimento e manutenção de sistemas ERP, APIs e aplicações web. Tenho maior interesse no **backend**, especialmente com Java, mas também exploro o desenvolvimento Full Stack para entender e construir aplicações de ponta a ponta.
 
-- Desenvolvimento e manutenção de funcionalidades em um sistema ERP baseado em arquitetura Java legada.
-- Criação e manutenção de endpoints e operações CRUD.
-- Utilização de JPA, JavaBeans e padrão Facade.
-- Consultas SQL e integração com banco de dados.
-- Análise e correção de bugs conforme as demandas da empresa.
+Por aqui você vai encontrar projetos, experimentos e estudos que fazem parte da minha evolução como desenvolvedor.
 
-**Líder de Projetos — Diagrama Soluções Integradas**  
-*Maio de 2025 – Setembro de 2025*
+## 🧰 Tecnologias
 
-- Coordenação de atividades de equipe técnica e acompanhamento de cronogramas.
-- Comunicação com clientes e alinhamento de demandas.
+<div align="center">
 
-**Projetista Elétrico Pleno — Diagrama Soluções Integradas**  
-*Março de 2019 – Junho de 2025*
+### Backend
+<img src="https://skillicons.dev/icons?i=java,spring,nodejs,express" alt="Java, Spring, Node.js e Express" />
 
-- Desenvolvimento de projetos elétricos e documentação técnica.
-- Utilização de AutoCAD e suporte às atividades de projetos.
+### Frontend
+<img src="https://skillicons.dev/icons?i=js,react,vite,html,css,tailwind" alt="JavaScript, React, Vite, HTML, CSS e Tailwind" />
 
-## Projetos em destaque
+### Banco de dados e ferramentas
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,git,github,docker" alt="PostgreSQL, MongoDB, MySQL, Git, GitHub e Docker" />
 
-### [ERP API](https://github.com/igornunescnt/erp-api)
-API backend desenvolvida como projeto pessoal, com operações CRUD, persistência em PostgreSQL e organização em camadas.
+</div>
 
-**Tecnologias:** Java, Spring Boot e PostgreSQL.
+## 🚀 Projetos em destaque
 
-### [EnergySolutions](https://github.com/igornunescnt/EnergySolutions)
-Aplicação web com integração entre frontend e backend, incluindo autenticação, controle de acesso e gerenciamento de contatos.
+<div align="center">
 
-**Tecnologias:** Node.js, Express, JavaScript, API REST e JWT.
+<a href="https://github.com/igornunescnt/erp-api">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=igornunescnt&repo=erp-api&theme=tokyonight&hide_border=true" alt="ERP API" />
+</a>
+<a href="https://github.com/igornunescnt/EnergySolutions">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=igornunescnt&repo=EnergySolutions&theme=tokyonight&hide_border=true" alt="EnergySolutions" />
+</a>
+<a href="https://github.com/igornunescnt/ProjectFlow-app">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=igornunescnt&repo=ProjectFlow-app&theme=tokyonight&hide_border=true" alt="ProjectFlow" />
+</a>
 
-### [ProjectFlow](https://github.com/igornunescnt/ProjectFlow-app)
-Aplicação para gerenciamento de tarefas em formato Kanban, com recursos de criação, movimentação, exclusão e conclusão de tarefas.
+</div>
 
-**Tecnologias:** React, Vite e Zustand.
+| Projeto | Um pouco sobre |
+|---|---|
+| [ERP API](https://github.com/igornunescnt/erp-api) | API com Java, Spring Boot, PostgreSQL e arquitetura em camadas. |
+| [EnergySolutions](https://github.com/igornunescnt/EnergySolutions) | Aplicação web com API REST, autenticação JWT e gerenciamento de contatos. |
+| [ProjectFlow](https://github.com/igornunescnt/ProjectFlow-app) | Gerenciador de tarefas em Kanban desenvolvido com React, Vite e Zustand. |
 
-## Formação
+## 📊 GitHub
 
-**Tecnólogo em Análise e Desenvolvimento de Sistemas (ADS)**
+<div align="center">
 
-## Contato
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=igornunescnt&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=igornunescnt&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas" />
 
-- **E-mail:** [igornunescnt@gmail.com](mailto:igornunescnt@gmail.com)
-- **LinkedIn:** [linkedin.com/in/nunesygor96](https://www.linkedin.com/in/nunesygor96/)
-- **Portfólio:** [ygornunes-porfolio.vercel.app](https://ygornunes-porfolio.vercel.app)
-- **GitHub:** [github.com/igornunescnt](https://github.com/igornunescnt)
+</div>
+
+---
+
+<div align="center">
+
+**Obrigado pela visita!**  
+Sempre aprendendo, construindo e evoluindo. 🚀
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:172554,100:111827&height=100&section=footer" width="100%" alt="" />
+
+</div>
