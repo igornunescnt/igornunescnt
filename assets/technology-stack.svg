@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="150" viewBox="0 0 1100 150" role="img" aria-labelledby="title">
+<title id="title">Tecnologias: Java, Spring Boot, Node.js, React, PostgreSQL, Git e Docker</title>
+<rect width="1100" height="150" rx="16" fill="#0f172a" stroke="#334155"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<g fill="#93c5fd" font-size="13" letter-spacing="1"><text x="183" y="38">BACKEND</text><text x="550" y="38">FRONTEND</text><text x="917" y="38">DADOS &amp; FERRAMENTAS</text></g>
+<g fill="#f8fafc" font-size="19" font-weight="600"><text x="183" y="78">Java • Spring Boot</text><text x="183" y="106" font-size="16" fill="#cbd5e1">Node.js • Express • APIs REST</text><text x="550" y="78">JavaScript • React</text><text x="550" y="106" font-size="16" fill="#cbd5e1">Vite • HTML • CSS</text><text x="917" y="78">PostgreSQL • MySQL</text><text x="917" y="106" font-size="16" fill="#cbd5e1">Git • GitHub • Docker</text></g>
+</g><path d="M366 52V124M733 52V124" stroke="#334155" stroke-width="1"/>
+</svg>
